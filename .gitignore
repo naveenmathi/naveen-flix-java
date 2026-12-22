@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.vercel/
+node_modules/
+filmtv-tv/build/
+filmtv-tv/lib/
+*.apk
+*.jks
+*.keystore
+*.log
+.DS_Store
